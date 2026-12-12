@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt – Kindt Spielplatzgeräte</title>
+  <meta name="description" content="Projekt anfragen bei Kindt Spielplatzeinrichtungen GmbH, Gutenbergweg 10, 59519 Möhnesee, Telefon 02924 8595-34.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/bitter-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="sprunglink" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="kopf">
+    <div class="huelle kopf__innen">
+      <!-- PLATZHALTER: Wortmarke durch das Logo (SVG) ersetzen -->
+      <a class="marke" href="index.html" aria-label="Kindt Spielplatzgeräte, zur Startseite">
+        <span class="marke__name">Kindt</span>
+        <span class="marke__zusatz">Spielplatzgeräte</span>
+      </a>
+
+      <nav id="hauptnavigation" class="nav" aria-label="Hauptnavigation">
+        <ul class="nav__liste">
+          <li><a href="leistungen.html">Leistungen</a></li>
+          <li><a href="spielwelten.html">Spielwelten</a></li>
+          <li><a href="referenzen.html">Referenzen</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+        </ul>
+        <p class="nav__anfrage"><a class="knopf" href="kontakt.html#anfrage">Projekt anfragen</a></p>
+      </nav>
+
+      <div class="kopf__aktion">
+        <a class="kopf__telefon" href="tel:+492924859534">02924&nbsp;8595-34</a>
+        <a class="knopf" href="kontakt.html#anfrage">Projekt anfragen</a>
+        <button class="menue-knopf" type="button" aria-expanded="false" aria-controls="hauptnavigation">Menü</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <div class="huelle seitenkopf">
+      <h1>Kontakt</h1>
+      <p class="einleitung">Schicken Sie uns Ihre Anfrage oder rufen Sie an. Für einige Bundesländer ist unser Vertriebspartner zuständig.</p>
+    </div>
+
+    <div class="abschnitt abschnitt--anschluss">
+      <div class="huelle raster">
+        <section class="kontaktseite__formular" aria-labelledby="anfrage">
+          <h2 id="anfrage">Projekt anfragen</h2>
+          <p>Felder mit <span class="feld__pflicht">*</span> sind Pflichtfelder.</p>
+
+          <form id="anfrage-formular" class="formular" novalidate>
+            <div class="hinweis">
+              <p>Entwurf: Das Formular prüft Ihre Eingaben, versendet aber noch nichts. <span class="ph">[PLATZHALTER: Versand einrichten]</span></p>
+            </div>
+
+            <div class="formular__zeile">
+              <div class="feld">
+                <label for="name">Name <span class="feld__pflicht" aria-hidden="true">*</span></label>
+                <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-fehler">
+                <p class="feld__fehler" id="name-fehler"></p>
+              </div>
+              <div class="feld">
+                <label for="organisation">Organisation oder Gemeinde</label>
+                <input id="organisation" name="organisation" type="text" autocomplete="organization">
+              </div>
+            </div>
+
+            <div class="formular__zeile">
+              <div class="feld">
+                <label for="email">E-Mail <span class="feld__pflicht" aria-hidden="true">*</span></label>
+                <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-fehler">
+                <p class="feld__fehler" id="email-fehler"></p>
+              </div>
+              <div class="feld">
+                <label for="telefon">Telefon</label>
+                <input id="telefon" name="telefon" type="tel" autocomplete="tel">
+              </div>
+            </div>
+
+            <div class="formular__zeile">
+              <div class="feld">
+                <label for="ort">Ort des Projekts <span class="feld__pflicht" aria-hidden="true">*</span></label>
+                <input id="ort" name="ort" type="text" required aria-describedby="ort-hilfe ort-fehler">
+                <p class="feld__hilfe" id="ort-hilfe">Postleitzahl und Ort – daran sehen wir, wer für Sie zuständig ist.</p>
+                <p class="feld__fehler" id="ort-fehler"></p>
+              </div>
+              <div class="feld">
+                <label for="anliegen">Anliegen <span class="feld__pflicht" aria-hidden="true">*</span></label>
+                <select id="anliegen" name="anliegen" required aria-describedby="anliegen-fehler">
+                  <option value="">Bitte wählen</option>
+                  <option>Neuer Spielplatz</option>
+                  <option>Erweiterung oder Umbau</option>
+                  <option>Einzelnes Gerät</option>
+                  <option>Wartung, Prüfung oder Ersatzteile</option>
+                  <option>Unterlagen für die Planung</option>
+                  <option>Sonstiges</option>
+                </select>
+                <p class="feld__fehler" id="anliegen-fehler"></p>
+              </div>
+            </div>
+
+            <div class="feld">
+              <label for="nachricht">Ihre Anfrage <span class="feld__pflicht" aria-hidden="true">*</span></label>
+              <textarea id="nachricht" name="nachricht" required aria-describedby="nachricht-hilfe nachricht-fehler"></textarea>
+              <p class="feld__hilfe" id="nachricht-hilfe">Zum Beispiel Größe der Fläche, Altersgruppen und gewünschter Zeitraum.</p>
+              <p class="feld__fehler" id="nachricht-fehler"></p>
+            </div>
+
+            <div class="feld">
+              <label for="datei">Lageplan oder Skizze (optional)</label>
+              <input id="datei" name="datei" type="file" accept=".pdf,.jpg,.jpeg,.png,.dwg" aria-describedby="datei-hilfe">
+              <p class="feld__hilfe" id="datei-hilfe">PDF, JPG, PNG oder DWG</p>
+            </div>
+
+            <div class="feld">
+              <div class="auswahl">
+                <input id="zustimmung" name="zustimmung" type="checkbox" required aria-describedby="zustimmung-fehler">
+                <label for="zustimmung">Ich bin einverstanden, dass meine Angaben zur Bearbeitung der Anfrage gespeichert werden. Einzelheiten stehen in der <a href="datenschutz.html">Datenschutzerklärung</a>. <span class="feld__pflicht" aria-hidden="true">*</span></label>
+              </div>
+              <p class="feld__fehler" id="zustimmung-fehler"></p>
+            </div>
+
+            <div id="formular-meldung" class="meldung" role="status"></div>
+
+            <p><button class="knopf" type="submit">Anfrage senden</button></p>
+          </form>
+        </section>
+
+        <aside class="kontaktseite__seite" aria-label="Kontaktdaten">
+          <div class="kontakt">
+            <h2>Direkt erreichen</h2>
+            <a class="kontakt__telefon" href="tel:+492924859534">02924&nbsp;8595-34</a>
+            <address>
+              Kindt Spielplatzeinrichtungen GmbH<br>
+              Gutenbergweg 10<br>
+              59519 Möhnesee
+            </address>
+            <dl class="kontakt__daten">
+              <dt>Fax</dt><dd>02924&nbsp;8595-43</dd>
+              <dt>E-Mail</dt><dd><span class="ph">[PLATZHALTER: E-Mail-Adresse]</span></dd>
+              <dt>Bürozeiten</dt><dd><span class="ph">[PLATZHALTER: Bürozeiten]</span></dd>
+            </dl>
+            <p><a href="https://www.openstreetmap.org/search?query=Gutenbergweg%2010%2C%2059519%20M%C3%B6hnesee" rel="external">Route planen auf OpenStreetMap<span class="vh"> (externe Website)</span></a></p>
+          </div>
+
+          <div id="regionen" class="region">
+            <h2>Zuständigkeit nach Region</h2>
+            <p>Für Nordrhein-Westfalen, das nördliche Niedersachsen, Schleswig-Holstein, Hamburg, Bremen und Rheinland-Pfalz (PLZ 54 und 56) ist unser Vertriebspartner zuständig:</p>
+            <address>
+              <strong>Tapper &amp; Hollmann GmbH</strong><br>
+              Donkweg 51<br>
+              47877 Willich-Anrath<br>
+              Telefon <a href="tel:+49215648080">02156&nbsp;4808-0</a><br>
+              Fax 02156&nbsp;4808-18
+            </address>
+            <p><a href="https://www.team-th.de" rel="external">team-th.de<span class="vh"> (externe Website)</span></a></p>
+            <p>Alle anderen Regionen und Anfragen aus dem Ausland betreuen wir direkt in Möhnesee.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="fuss">
+    <div class="huelle">
+      <div class="fuss__raster">
+        <div>
+          <a class="marke" href="index.html" aria-label="Kindt Spielplatzgeräte, zur Startseite">
+            <span class="marke__name">Kindt</span>
+            <span class="marke__zusatz">Spielplatzgeräte</span>
+          </a>
+          <p>Planung, Herstellung, Montage und Wartung von Spielplätzen aus Naturholz.</p>
+        </div>
+        <div>
+          <h2 class="fuss__titel">Kontakt</h2>
+          <address>
+            Kindt Spielplatzeinrichtungen GmbH<br>
+            Gutenbergweg 10<br>
+            59519 Möhnesee
+          </address>
+          <p>
+            Telefon <a href="tel:+492924859534">02924&nbsp;8595-34</a><br>
+            Fax 02924&nbsp;8595-43<br>
+            <span class="ph">[PLATZHALTER: E-Mail-Adresse]</span>
+          </p>
+        </div>
+        <div>
+          <h2 class="fuss__titel">Seiten</h2>
+          <ul>
+            <li><a href="leistungen.html">Leistungen</a></li>
+            <li><a href="spielwelten.html">Spielwelten</a></li>
+            <li><a href="referenzen.html">Referenzen</a></li>
+            <li><a href="ueber-uns.html">Über uns</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="fuss__unten">
+        <p>© 2026 Kindt Spielplatzeinrichtungen GmbH</p>
+        <ul>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
